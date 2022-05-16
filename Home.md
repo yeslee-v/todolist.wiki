@@ -17,7 +17,7 @@
 npm install -g @vue/cli
 ```
 
-1. 다음 명령어를 통해 Vue CLI 패키지가 제대로 설치되었는지 확인한다
+1. Vue CLI 패키지가 제대로 설치되었는지 확인한다
 ```bash
 vue --version
 ```
