@@ -49,5 +49,5 @@ vue create [project name]
 
 | stack  | version  |
 |---|---|
-|vue |2.6.14|
-|@vue/cli| 5.0.0|
+|vue|2.6.14|
+|@vue/cli| 5.0.4|
